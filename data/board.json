@@ -1,0 +1,240 @@
+{
+  "mission": {
+    "name": "Mission Control: Growth Squad",
+    "globalObjective": "Align the squad around growth KPIs (traffic, conversions, awareness) with minimal busywork.",
+    "lastUpdated": "2026-02-08T18:19:18.916Z",
+    "priorityGuideline": "Prioritize issues that unlock new visibility before tactical polish"
+  },
+  "columns": [
+    "Inbox",
+    "Assigned",
+    "Active",
+    "Review",
+    "Done",
+    "Waiting"
+  ],
+  "agents": [
+    {
+      "id": "jarvis",
+      "type": "chief",
+      "displayName": "Jarvis",
+      "status": "working",
+      "skills": [
+        "coordination",
+        "quality-control",
+        "communication",
+        "automation"
+      ],
+      "attention": []
+    },
+    {
+      "id": "seo",
+      "type": "specialist",
+      "displayName": "SEO Specialist",
+      "workload": "3 active",
+      "skills": [
+        "keyword research",
+        "audits",
+        "schema"
+      ]
+    },
+    {
+      "id": "content",
+      "type": "specialist",
+      "displayName": "Content Strategist",
+      "workload": "2 active",
+      "skills": [
+        "storytelling",
+        "scripts",
+        "email"
+      ]
+    },
+    {
+      "id": "design",
+      "type": "specialist",
+      "displayName": "Design Lead",
+      "workload": "1 active",
+      "skills": [
+        "ux",
+        "visual specs",
+        "prototyping"
+      ]
+    },
+    {
+      "id": "dev",
+      "type": "specialist",
+      "displayName": "Dev Agent",
+      "workload": "1 active",
+      "skills": [
+        "implementation",
+        "deployments",
+        "testing"
+      ]
+    },
+    {
+      "id": "analytics",
+      "type": "specialist",
+      "displayName": "Analytics Scout",
+      "workload": "monitoring",
+      "skills": [
+        "dashboards",
+        "alerts",
+        "insights"
+      ]
+    },
+    {
+      "id": "review",
+      "type": "specialist",
+      "displayName": "Review Agent",
+      "workload": "standby",
+      "skills": [
+        "qa",
+        "proofreading",
+        "alignment"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "card-ux-1",
+      "title": "Homepage UX Design Improvements - Specs",
+      "column": "Review",
+      "priority": "high",
+      "assignee": "design",
+      "status": "Deliverable",
+      "tags": [
+        "design",
+        "ux",
+        "specs"
+      ],
+      "context": "Visual design specs based on Shuri's UX analysis (testimonials carousel, rotation, social proof).",
+      "timeline": {
+        "created": "2026-02-06T09:31:00Z",
+        "updated": "2026-02-08T18:19:18.916Z",
+        "due": "2026-02-09T12:00:00Z"
+      },
+      "deliverables": [
+        "Final homepage UX spec doc",
+        "Carousel mockups + assets",
+        "Hand-off note for Dev agent"
+      ],
+      "notes": [
+        "20+ testimonials available but only 1 showing -> rotating cards needed",
+        "Design solution uses rotating testimonial cards + social proof density"
+      ]
+    },
+    {
+      "id": "card-seo-1",
+      "title": "Directory coverage and schema quick wins",
+      "column": "Active",
+      "priority": "normal",
+      "assignee": "seo",
+      "status": "Research",
+      "tags": [
+        "seo",
+        "analytics",
+        "directories"
+      ],
+      "context": "Audit directories for gaps, ready-to-submit assets, and schema opportunities for testimonials/pricing.",
+      "timeline": {
+        "created": "2026-02-07T14:20:00Z",
+        "updated": "2026-02-08T18:15:00Z"
+      },
+      "deliverables": [
+        "Directory audit markdown (ready-to-submit)",
+        "Schema TODO list (testimonials, pricing, faq)"
+      ],
+      "notes": [
+        "Directories listed: TAAFT, G2, Capterra, ProductHunt... Gap: AutoMall, altopls, WebCatalog",
+        "Actionable: Email submission ready for artooldirectory.com"
+      ]
+    },
+    {
+      "id": "card-content-1",
+      "title": "Craft podcast outreach brief",
+      "column": "Inbox",
+      "priority": "normal",
+      "assignee": "content",
+      "status": "Brief",
+      "tags": [
+        "content",
+        "outreach",
+        "podcast"
+      ],
+      "context": "Thibaut wants to map which podcasts to pitch, gather topics, record availability.",
+      "timeline": {
+        "created": "2026-02-08T18:20:00Z",
+        "updated": "2026-02-08T18:22:00Z"
+      },
+      "deliverables": [
+        "Podcast prioritization matrix",
+        "Pitch templates + story angles"
+      ],
+      "notes": [
+        "Need follow-up info: budgets, preferred hosts, time windows"
+      ]
+    },
+    {
+      "id": "card-dev-1",
+      "title": "Implement rotating testimonials on homepage",
+      "column": "Assigned",
+      "priority": "high",
+      "assignee": "dev",
+      "status": "Implementation",
+      "tags": [
+        "dev",
+        "ux",
+        "release"
+      ],
+      "context": "Translate carousel spec into code, ensure responsive, hook to CMS data.",
+      "timeline": {
+        "created": "2026-02-07T16:03:00Z",
+        "updated": "2026-02-08T17:55:00Z",
+        "due": "2026-02-10T09:00:00Z"
+      },
+      "deliverables": [
+        "Working carousel component",
+        "Deployment instructions",
+        "QA checklist"
+      ],
+      "notes": [
+        "Need final copy & icons from Content + assets from Design"
+      ]
+    },
+    {
+      "id": "card-analytics-1",
+      "title": "Investigate traffic drop on /prix",
+      "column": "Waiting",
+      "priority": "high",
+      "assignee": "analytics",
+      "status": "Blocked",
+      "tags": [
+        "analytics",
+        "issue",
+        "growth"
+      ],
+      "context": "Analytics agent noticed conversion dip; waiting on funnel instrumentation updates.",
+      "timeline": {
+        "created": "2026-02-07T13:00:00Z",
+        "updated": "2026-02-08T18:10:00Z"
+      },
+      "deliverables": [
+        "Issue brief",
+        "Suggested instrumentation fix",
+        "Priority alert for Jarvis"
+      ],
+      "notes": [
+        "Event missing on pricing CTA — needs dev instrumentation",
+        "Jarvis: notify Dev + Analytics when instrumentation ready"
+      ]
+    }
+  ],
+  "analytics": {
+    "signals": [
+      "Search intent: 'AI chatbot without hallucinations' trending +12%",
+      "Testimonial schema missing on pricing page",
+      "Directory coverage complete except 4 high-impact gaps"
+    ],
+    "lastScan": "2026-02-08T18:25:00Z"
+  }
+}

@@ -1,0 +1,9 @@
+logs/
+data/mission.db
+frontend-react/node_modules/
+frontend-react/dist/
+node_modules/
+*.log
+*.lock
+config/telegram.json
+.env
